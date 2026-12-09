@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Realtime voice receptionist for a dental clinic (LiveKit Agents)"
 requires-python = ">=3.11,<3.14"
 dependencies = [
-    "livekit-agents[deepgram,cartesia,elevenlabs,groq,openai,silero,turn-detector]~=1.9",
+    "livekit-agents[deepgram,cartesia,anthropic,elevenlabs,silero,turn-detector]~=1.9",
     "python-dotenv>=1.0",
 ]
 
