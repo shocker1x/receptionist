@@ -4,3 +4,4 @@
 __pycache__/
 *.pyc
 metrics/*.jsonl
+data/
